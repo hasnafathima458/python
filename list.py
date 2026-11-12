@@ -1,4 +1,6 @@
-a = [1,2,3,4,"string"]
+a = [1, 2, 5, 3.5,]
+# print(len(a))
+
 # a.append(7)
 # print(a)
 
@@ -11,14 +13,13 @@ a = [1,2,3,4,"string"]
 # a.remove(2)
 # print(a)
 
-# b=a.pop((3))
+# a.pop()
 # print(a)
 
 # a.clear()
 # print(a)
 
-# a.index(3)
-# print(a)
+# print(a.index(1))
 
 # a.count(3)
 # print(a)
@@ -26,5 +27,13 @@ a = [1,2,3,4,"string"]
 # a.reverse()
 # print(a)
 
-a.copy()
+# b = a.copy()
+# print(a)
+# print(b)
+
+# a.sort()
+# print(a)
+
+b = sorted(a)
 print(a)
+print(b)
