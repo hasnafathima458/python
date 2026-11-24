@@ -1,4 +1,4 @@
-student = {"name": "Hasna","age": 24,"place": "kerala"}
+# student = {"name": "Hasna","age": 24,"place": "kerala"}
 # print(student)
 # print(student["age"])
 
@@ -56,5 +56,25 @@ student = {"name": "Hasna","age": 24,"place": "kerala"}
 # print(student)
 # b = student.setdefault("age", 23)
 # print(b)
-b = student.setdefault("mark", 32)
-print(b)
+# b = student.setdefault("mark", 32)
+# print(b)
+
+# std={"class": 9,"age": 10, "mark": 44}
+# even={key: value for key,value in std.items() if value % 2 == 0}
+# print(even)
+
+# a={"a":1,"b":"abc","c":"rd","d":2.4}
+# keys=[]
+# for key,value in a.items():
+#     if not isinstance(value,str):
+#         keys.append(key)
+# for key in keys:
+#     del a[key]  
+# print(a)          
+
+a={"c":1,"d":34,"e":7,"f":10,"g":13}
+odd={}
+for key,value in a.items():
+    if value % 2 != 0:
+        odd={key:value}
+        print(odd)

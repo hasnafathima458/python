@@ -42,9 +42,25 @@
 #         break
 #     print(i)      
 
-num=[1,2,3,5,6,7,9]
-odd=[]
-for n in num:
-    if n % 2 != 0:
-        odd.append(n)
-print(odd)
+# num=[1,2,3,5,6,7,9]
+# odd=[]
+# for n in num:
+#     if n % 2 != 0:
+#         odd.append(n)
+# print(odd)
+
+# num=[i for i in range(1,6)]
+# print(num)
+
+# num=[i**2 for i in range(1,6)]
+# print(num)
+
+# num=[i for i in range(1,10) if i % 2 == 0]
+# print(num)
+
+# num=[i**2 if i % 2 == 0 else i**3 for i in range(1,11)]
+# print(num)
+
+num=[1,2,2,3,4,4,5,6]
+even_set={x for x in num if x % 2 == 0}
+print(even_set)
