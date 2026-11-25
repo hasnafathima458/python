@@ -59,6 +59,17 @@
 # b = student.setdefault("mark", 32)
 # print(b)
 
+# numbers=[1,2,3,4,5]
+# square={}
+# for n in numbers:
+#     square[n]=n*n
+# print(square)   
+#     // using dict comprehension
+# numbers=[1,2,3,4,5]
+# square={n:n*n for n in numbers}
+# print(square)
+
+
 # std={"class": 9,"age": 10, "mark": 44}
 # even={key: value for key,value in std.items() if value % 2 == 0}
 # print(even)
@@ -72,9 +83,29 @@
 #     del a[key]  
 # print(a)          
 
-a={"c":1,"d":34,"e":7,"f":10,"g":13}
-odd={}
-for key,value in a.items():
-    if value % 2 != 0:
-        odd={key:value}
-        print(odd)
+# a={"c":1,"d":34,"e":7,"f":10,"g":13}
+# odd={}
+# for key,value in a.items():
+#     if value % 2 != 0:
+#         odd={key:value}
+#         print(odd)
+
+# numbers=[-3,-1,0,2,5]
+# result={}
+# for x in numbers:
+#     if x > 0:
+#         result[x]="positive"
+#     else:
+#         result[x]="negative"
+# print(result)   
+
+# numbers=[-3,-1,0,1,2,5]
+# d={i:"positive" if i > 0 else("negative" if i < 0 else "zero")for i in numbers}
+# print(d)
+
+# numbers={n: n**3 for n in range(1,6)}
+# print(numbers)
+
+names=["appe","banan","orage"]
+result={n: len(n) for n in names}
+print(result)

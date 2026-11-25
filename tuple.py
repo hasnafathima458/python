@@ -15,7 +15,19 @@ a = (1,2,3,4,5)
 # a += b
 # print(a)
 
-b = list(a)
-b.remove(4)
-a = tuple(b)
+# b = list(a)
+# b.remove(4)
+# a = tuple(b)
+# print(a)
+
+# a=(1,2,3,4,5)
+# b=list(a)
+# b[1]=11
+# a=tuple(b)
+# print(a)
+
+a=(1,2,3,"hai",45,66,"bei")
+b=list(a)
+b[3]="good"
+a=tuple(b)
 print(a)

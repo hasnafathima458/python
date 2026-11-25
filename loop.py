@@ -61,6 +61,10 @@
 # num=[i**2 if i % 2 == 0 else i**3 for i in range(1,11)]
 # print(num)
 
-num=[1,2,2,3,4,4,5,6]
-even_set={x for x in num if x % 2 == 0}
-print(even_set)
+# num=[1,2,2,3,4,4,5,6]
+# even_set={x for x in num if x % 2 == 0}
+# print(even_set)
+
+a=[2,4,10,5.5,11,-1,0,-34]
+numbers=[i for i in a if i > 0]
+print(numbers)
