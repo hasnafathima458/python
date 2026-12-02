@@ -106,6 +106,38 @@
 # numbers={n: n**3 for n in range(1,6)}
 # print(numbers)
 
-names=["appe","banan","orage"]
-result={n: len(n) for n in names}
+# names=["appe","banan","orage"]
+# result={n: len(n) for n in names}
+# print(result)
+
+# cubes={i: i**3 for i in range(1,21)}
+# print(cubes)
+
+# word="dictionary"
+# vowels="aeiou"
+# result={vowel: word.count(vowel) for vowel in vowels}
+# print(result)
+
+# word="python"
+# result={word: word[::-1]}
+# print(result)
+
+# items=[("a",1),("b",23),("c",None)]
+# result={key:value for key,value in items if value is not None}
+# print(result)
+
+# prices={"apple":150,"banana":65,"orange":90}
+# result={item: price * 0.9 for item, price in prices.items()}
+# print(result)
+
+# thing={"apple":12,"orange":567,"papaya":37,"ice":378}
+# result={key:value for key, value in thing.items() if key[0] in "aeiou"}
+# print(result)
+
+# numbers=[1,2,3,-4,5,6.7,0,3.2]
+# result={i:"positive" if i > 0 else "negative" if i < 0 else "zero" for i in numbers}
+# print(result)
+
+numbers=[1,2,2,3,3,3]
+result={num: numbers.count(num) for num in numbers}
 print(result)
