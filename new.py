@@ -44,10 +44,19 @@
 #     print("cleanup")
 
 
-class InvalidAgeErro(Exception):
-    pass
-def check_age(age):
-    if age<18:
-        raise InvalidAgeErro("Age must be 18+")
-    print("eligilble") 
-check_age(25)           
+# class InvalidAgeErro(Exception):
+#     pass
+# def check_age(age):
+#     if age<18:
+#         raise InvalidAgeErro("Age must be 18+")
+#     print("eligilble") 
+# check_age(15) 
+
+# file=open("new.txt","r")
+# print(file.read())
+# file.close()
+
+with open("new.txt","a") as f:
+    f.write("beiiiiii guyzzzz")
+with open("new.txt","r") as f:
+    print(f.read())
